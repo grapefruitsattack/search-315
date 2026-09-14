@@ -11,6 +11,7 @@ import Mypage from "@/features/app/mypage/Mypage";
 import MypageTabs from "@/features/app/mypage/components/MypageTabs";
 import MypageChart from "@/features/app/mypage/MypageChart";
 import { conversionUserChartData } from "@/features/common/utils/mypage/conversionDataUtils";
+import { UseUserReading } from "@/features/app/search/provider/UserReadingProvider";
 
 export default async function Page() {
   const session = await auth.api.getSession({
