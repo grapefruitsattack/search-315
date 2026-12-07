@@ -1760,13 +1760,23 @@
     "songName": "POPPIN' PLANET"
   },
   {
-    "videoId": "RKpCpM4_sGM",
+    "videoId": "ulOmfWv7abE",
     "songId": "10A10_2",
     "title": "Café Parade「Chocolate Special」2DMV",
     "siteType": "youtube",
-    "url": "https://youtu.be/RKpCpM4_sGM",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/RKpCpM4_sGM?mute=1&modestbranding=1",
-    "thumbnailUrl": "http://img.youtube.com/vi/RKpCpM4_sGM/mqdefault.jpg",
+    "url": "https://youtu.be/ulOmfWv7abE",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/ulOmfWv7abE?mute=1&modestbranding=1",
+    "thumbnailUrl": "http://img.youtube.com/vi/ulOmfWv7abE/mqdefault.jpg",
     "songName": "Chocolate Special"
+  },
+  {
+    "videoId": "9NV0GqzPkso",
+    "songId": "COD16_1",
+    "title": "Legenders「リフレインアトリウム」2DMV",
+    "siteType": "youtube",
+    "url": "https://youtu.be/9NV0GqzPkso",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/9NV0GqzPkso?mute=1&modestbranding=1",
+    "thumbnailUrl": "http://img.youtube.com/vi/9NV0GqzPkso/mqdefault.jpg",
+    "songName": "リフレインアトリウム"
   }
 ]

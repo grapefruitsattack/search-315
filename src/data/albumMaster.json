@@ -4334,5 +4334,37 @@
     "releasePage": "https://www.lantis.jp/sidem/releaseinfo/release_LACM-24794.html",
     "trialYoutubeId": "qehUw0zK8IM",
     "description": ""
+  },
+  {
+    "sereisId": "JTFB",
+    "albumId": "JTFBJ",
+    "albumTitleFull": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES “JubilanT” COLLABORATION SONG 「Jubilant Refrain」【Jupiter盤】",
+    "albumTitle": "Jubilant Refrain【Jupiter盤】",
+    "subscFlg": 0,
+    "colleFlg": 0,
+    "isSoloColle": 0,
+    "isUnitColle": 0,
+    "releaseDate": "20270224",
+    "displayArtist": "Jupiter & TRIGGER",
+    "artist": "[JUP00] & TRIGGER",
+    "releasePage": "https://www.lantis.jp/sidem/releaseinfo/release_LACM-24856.html",
+    "trialYoutubeId": "",
+    "description": ""
+  },
+  {
+    "sereisId": "JTFB",
+    "albumId": "JTFBT",
+    "albumTitleFull": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES “JubilanT” COLLABORATION SONG 「Jubilant Refrain」【TRIGGER盤】",
+    "albumTitle": "Jubilant Refrain【TRIGGER盤】",
+    "subscFlg": 0,
+    "colleFlg": 0,
+    "isSoloColle": 0,
+    "isUnitColle": 0,
+    "releaseDate": "20270224",
+    "displayArtist": "Jupiter & TRIGGER",
+    "artist": "[JUP00] & TRIGGER",
+    "releasePage": "https://idolish7.lantis.jp/news/2721/",
+    "trialYoutubeId": "",
+    "description": ""
   }
 ]

@@ -45222,5 +45222,93 @@
     "singingInfoId": "BEI03",
     "releaseDate": "20261223",
     "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP00",
+    "releaseDate": "20270224",
+    "type": "c"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_2",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_3",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_4",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP00",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": ""
   }
 ]
