@@ -42488,6 +42488,22 @@
     "type": "sver"
   },
   {
+    "trackNo": 7,
+    "albumId": "OC2025SOBS",
+    "songId": "OC2025SOBS_7",
+    "singingInfoId": "DRS02",
+    "releaseDate": "20260131",
+    "type": "sver"
+  },
+  {
+    "trackNo": 11,
+    "albumId": "OC2025SOBS",
+    "songId": "OC2025SOBS_11",
+    "singingInfoId": "DRS02",
+    "releaseDate": "20260131",
+    "type": "c"
+  },
+  {
     "trackNo": 1,
     "albumId": "FBFWGFCUS",
     "songId": "FBFWGFCUS_1",
@@ -44870,5 +44886,429 @@
     "singingInfoId": "FLG03",
     "releaseDate": "20260930",
     "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP00",
+    "releaseDate": "20261021",
+    "type": "u"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP01",
+    "releaseDate": "20261021",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP02",
+    "releaseDate": "20261021",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP03",
+    "releaseDate": "20261021",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP04",
+    "releaseDate": "20261021",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS12",
+    "songId": "MTS12_1",
+    "singingInfoId": "CFP05",
+    "releaseDate": "20261021",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "MTS12",
+    "songId": "MTS12_2",
+    "singingInfoId": "CFP01",
+    "releaseDate": "20261021",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "MTS12",
+    "songId": "MTS12_3",
+    "singingInfoId": "CFP02",
+    "releaseDate": "20261021",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "MTS12",
+    "songId": "MTS12_4",
+    "singingInfoId": "CFP03",
+    "releaseDate": "20261021",
+    "type": "sver"
+  },
+  {
+    "trackNo": 5,
+    "albumId": "MTS12",
+    "songId": "MTS12_5",
+    "singingInfoId": "CFP04",
+    "releaseDate": "20261021",
+    "type": "sver"
+  },
+  {
+    "trackNo": 6,
+    "albumId": "MTS12",
+    "songId": "MTS12_6",
+    "singingInfoId": "CFP05",
+    "releaseDate": "20261021",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS13",
+    "songId": "MTS13_1",
+    "singingInfoId": "JUP00",
+    "releaseDate": "20261125",
+    "type": "u"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS13",
+    "songId": "MTS13_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20261125",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS13",
+    "songId": "MTS13_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20261125",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS13",
+    "songId": "MTS13_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20261125",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "MTS13",
+    "songId": "MTS13_2",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20261125",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "MTS13",
+    "songId": "MTS13_3",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20261125",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "MTS13",
+    "songId": "MTS13_4",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20261125",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "DBL00",
+    "releaseDate": "20261202",
+    "type": "c"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "DBL01",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "DBL02",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "SSK00",
+    "releaseDate": "20261202",
+    "type": "c"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "SSK01",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "SSK02",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "CLF00",
+    "releaseDate": "20261202",
+    "type": "c"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "CLF01",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "CLF02",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_1",
+    "singingInfoId": "CLF03",
+    "releaseDate": "20261202",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_2",
+    "singingInfoId": "DBL01",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_3",
+    "singingInfoId": "DBL02",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_4",
+    "singingInfoId": "SSK01",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 5,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_5",
+    "singingInfoId": "SSK02",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 6,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_6",
+    "singingInfoId": "CLF01",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 7,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_7",
+    "singingInfoId": "CLF02",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 8,
+    "albumId": "MFES2026",
+    "songId": "MFES2026_8",
+    "singingInfoId": "CLF03",
+    "releaseDate": "20261202",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS14",
+    "songId": "MTS14_1",
+    "singingInfoId": "BEI00",
+    "releaseDate": "20261223",
+    "type": "u"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS14",
+    "songId": "MTS14_1",
+    "singingInfoId": "BEI01",
+    "releaseDate": "20261223",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS14",
+    "songId": "MTS14_1",
+    "singingInfoId": "BEI02",
+    "releaseDate": "20261223",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS14",
+    "songId": "MTS14_1",
+    "singingInfoId": "BEI03",
+    "releaseDate": "20261223",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "MTS14",
+    "songId": "MTS14_2",
+    "singingInfoId": "BEI01",
+    "releaseDate": "20261223",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "MTS14",
+    "songId": "MTS14_3",
+    "singingInfoId": "BEI02",
+    "releaseDate": "20261223",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "MTS14",
+    "songId": "MTS14_4",
+    "singingInfoId": "BEI03",
+    "releaseDate": "20261223",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP00",
+    "releaseDate": "20270224",
+    "type": "c"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_2",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_3",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "JTFBJ",
+    "songId": "JTFBJ_4",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP00",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270224",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "JTFBT",
+    "songId": "JTFBT_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270224",
+    "type": ""
   }
 ]
