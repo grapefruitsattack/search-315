@@ -45310,5 +45310,245 @@
     "singingInfoId": "JUP03",
     "releaseDate": "20270224",
     "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "DRS01",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "BEI03",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "FRM02",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "HIJ01",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "HIJ05",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "SSK01",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "CFP03",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "CFP05",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "MFM02",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "KGD01",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "KGD02",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "KGD03",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "FLG02",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISW",
+    "songId": "AJISW_1",
+    "singingInfoId": "CLF03",
+    "releaseDate": "20270224",
+    "type": "t"
+  },
+  {
+    "trackNo": 2,
+    "albumId": "AJISW",
+    "songId": "AJISW_2",
+    "singingInfoId": "JUP01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "AJISW",
+    "songId": "AJISW_3",
+    "singingInfoId": "DRS01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "AJISW",
+    "songId": "AJISW_4",
+    "singingInfoId": "BEI03",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 5,
+    "albumId": "AJISW",
+    "songId": "AJISW_5",
+    "singingInfoId": "FRM02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 6,
+    "albumId": "AJISW",
+    "songId": "AJISW_6",
+    "singingInfoId": "HIJ01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 7,
+    "albumId": "AJISW",
+    "songId": "AJISW_7",
+    "singingInfoId": "HIJ05",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 8,
+    "albumId": "AJISW",
+    "songId": "AJISW_8",
+    "singingInfoId": "SSK01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 9,
+    "albumId": "AJISW",
+    "songId": "AJISW_9",
+    "singingInfoId": "CFP03",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 10,
+    "albumId": "AJISW",
+    "songId": "AJISW_10",
+    "singingInfoId": "CFP05",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 11,
+    "albumId": "AJISW",
+    "songId": "AJISW_11",
+    "singingInfoId": "MFM02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 12,
+    "albumId": "AJISW",
+    "songId": "AJISW_12",
+    "singingInfoId": "KGD01",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 13,
+    "albumId": "AJISW",
+    "songId": "AJISW_13",
+    "singingInfoId": "KGD02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 14,
+    "albumId": "AJISW",
+    "songId": "AJISW_14",
+    "singingInfoId": "KGD03",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 15,
+    "albumId": "AJISW",
+    "songId": "AJISW_15",
+    "singingInfoId": "FLG02",
+    "releaseDate": "20270224",
+    "type": "sver"
+  },
+  {
+    "trackNo": 16,
+    "albumId": "AJISW",
+    "songId": "AJISW_16",
+    "singingInfoId": "CLF03",
+    "releaseDate": "20270224",
+    "type": "sver"
   }
 ]
