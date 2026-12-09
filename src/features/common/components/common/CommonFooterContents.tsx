@@ -24,7 +24,7 @@ export default function CommonFooterContents() {
   
   return (<>
     <div className={`border-t inset-shadow-sm  
-      w-full ${currentPath.includes('/search/story/')?' pc:w-full ':' pc:w-[calc(100%-240px)] '}
+      w-full ${currentPath.includes('/search')?' pc:w-full ':' pc:w-[calc(100%-240px)] '}
       ml-auto bg-gray-900
       flex flex-col text-center pt-12 pb-4  text-gray-50 mobileL:text-sm mobileM:text-sm text-xs`}
     >
