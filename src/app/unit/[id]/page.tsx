@@ -60,7 +60,7 @@ const Units = async ({
         <UnitPageMain unitId={id} type={type}/>
       </div>
 
-      <UnitPageTabs />
+      <UnitPageTabs unitId={id} />
 
       <div 
         className="flex flex-col mt-6 gap-10
