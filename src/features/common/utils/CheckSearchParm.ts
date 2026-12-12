@@ -4,12 +4,20 @@ import { CATEGORY } from '@/features/common//const/StoryInfoConst'
 export function CheckSingingInfoParm(infoIdParms: string[], excludeUnit: boolean): string[]
 {
     const resultParams: string[] = [];
-    const idols = singingMaster.filter(data=>excludeUnit!==true||data.personFlg===1).map((data)=> data.singingInfoId);
+    const units = singingMaster.filter(data=>data.personFlg===0).map((data)=> data.singingInfoId);
+    const idols = singingMaster.filter(data=>data.personFlg===1).map((data)=> data.singingInfoId);
     infoIdParms.forEach((infoId)=>{
-        if(idols.includes(infoId)) resultParams.push(infoId);
+      if(excludeUnit){
+        if(units.includes(infoId)){
+          resultParams.push(...idols.filter((idolStr)=>idolStr.substring(0, 3)===infoId.substring(0, 3)));
+        }
+      }else{
+        if(units.includes(infoId)) resultParams.push(infoId);
+      }
+      if(idols.includes(infoId)) resultParams.push(infoId);
     });
 
-    return resultParams;
+    return Array.from(new Set(resultParams));
 }
 export function CheckStoryCategoryParm(categoryParms: string[]): string[]
 {
