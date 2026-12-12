@@ -14,9 +14,11 @@ import type { SongMaster } from '@/data/types';
 import SongList from "@/features/common/components/SongList";
 
 export default function SongCarousel(
-  { songArray,displaySongCnt,displayArtist,useArtistBadge,displayReleaseDate,useBadgeShortName=0}
-  : { songArray: SongMaster[], displaySongCnt: number, displayArtist:boolean, useArtistBadge: number, displayReleaseDate:boolean, useBadgeShortName?:number, }
+  { carouselId,songArray,displaySongCnt,displayArtist,useArtistBadge,displayReleaseDate,useBadgeShortName=0}
+  : { carouselId:string,songArray: SongMaster[], displaySongCnt: number, displayArtist:boolean, useArtistBadge: number, displayReleaseDate:boolean, useBadgeShortName?:number, }
 ) {
+  const storageKey = `song-carousel-${carouselId}`;
+
   const [api, setApi] = React.useState<CarouselApi>();
   const [current, setCurrent] = React.useState(0);
   const [count, setCount] = React.useState(0);
@@ -27,16 +29,40 @@ export default function SongCarousel(
     );
 
   React.useEffect(() => {
-    if (!api) {
-      return;
-    }
+    if (!api) return;
 
     setCount(api.scrollSnapList().length);
-    setCurrent(api.selectedScrollSnap() + 1);
 
-    api.on("select", () => {
-      setCurrent(api.selectedScrollSnap() + 1);
-    });
+    // 保存されているページ番号を取得
+    const savedIndex = Number(
+      sessionStorage.getItem(storageKey) ?? 0
+    );
+
+    // 範囲外なら0に戻す
+    const initialIndex = Math.min(
+      Math.max(savedIndex, 0),
+      api.scrollSnapList().length - 1
+    );
+
+    // 初期位置を復元
+    api.scrollTo(initialIndex, true);
+
+    setCurrent(initialIndex + 1);
+
+    const handleSelect = () => {
+      const index = api.selectedScrollSnap();
+
+      setCurrent(index + 1);
+
+      // 現在位置を保存
+      sessionStorage.setItem(storageKey, String(index));
+    };
+
+    api.on("select", handleSelect);
+
+    return () => {
+      api.off("select", handleSelect);
+    };
   }, [api]);
 
   if(songArray.length<=displaySongCnt) {
