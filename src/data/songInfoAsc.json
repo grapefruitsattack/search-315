@@ -45225,6 +45225,62 @@
   },
   {
     "trackNo": 1,
+    "albumId": "MTS15",
+    "songId": "MTS15_1",
+    "singingInfoId": "SAI00",
+    "releaseDate": "20270127",
+    "type": "u"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS15",
+    "songId": "MTS15_1",
+    "singingInfoId": "SAI01",
+    "releaseDate": "20270127",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS15",
+    "songId": "MTS15_1",
+    "singingInfoId": "SAI02",
+    "releaseDate": "20270127",
+    "type": ""
+  },
+  {
+    "trackNo": 1,
+    "albumId": "MTS15",
+    "songId": "MTS15_1",
+    "singingInfoId": "SAI03",
+    "releaseDate": "20270127",
+    "type": ""
+  },
+  {
+    "trackNo": 2,
+    "albumId": "MTS15",
+    "songId": "MTS15_2",
+    "singingInfoId": "SAI01",
+    "releaseDate": "20270127",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "MTS15",
+    "songId": "MTS15_3",
+    "singingInfoId": "SAI02",
+    "releaseDate": "20270127",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "MTS15",
+    "songId": "MTS15_4",
+    "singingInfoId": "SAI03",
+    "releaseDate": "20270127",
+    "type": "sver"
+  },
+  {
+    "trackNo": 1,
     "albumId": "JTFBJ",
     "songId": "JTFBJ_1",
     "singingInfoId": "JUP00",
@@ -45278,38 +45334,6 @@
     "singingInfoId": "JUP03",
     "releaseDate": "20270224",
     "type": "sver"
-  },
-  {
-    "trackNo": 1,
-    "albumId": "JTFBT",
-    "songId": "JTFBT_1",
-    "singingInfoId": "JUP00",
-    "releaseDate": "20270224",
-    "type": ""
-  },
-  {
-    "trackNo": 1,
-    "albumId": "JTFBT",
-    "songId": "JTFBT_1",
-    "singingInfoId": "JUP01",
-    "releaseDate": "20270224",
-    "type": ""
-  },
-  {
-    "trackNo": 1,
-    "albumId": "JTFBT",
-    "songId": "JTFBT_1",
-    "singingInfoId": "JUP02",
-    "releaseDate": "20270224",
-    "type": ""
-  },
-  {
-    "trackNo": 1,
-    "albumId": "JTFBT",
-    "songId": "JTFBT_1",
-    "singingInfoId": "JUP03",
-    "releaseDate": "20270224",
-    "type": ""
   },
   {
     "trackNo": 1,
