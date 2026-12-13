@@ -13,7 +13,9 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import { BookOpen, MessageSquareMore, ExternalLink, MessageCircleQuestion, Info, Sparkle } from 'lucide-react';
+import { 
+  BookOpen, MessageSquareMore, ExternalLink, MessageCircleQuestion, Info, Sparkle, Music 
+} from 'lucide-react';
  
 export default function CommonMenu() {
 
@@ -23,12 +25,12 @@ export default function CommonMenu() {
   
   return (<>
     <div className='flex flex-col mt-6 gap-4 text-base'>
-      <div className='hover:text-zinc-800 text-zinc-500'>
+      <div className='group hover:text-zinc-900 text-zinc-500'>
         <button
           className=' pr-4 flex w-full'
             onClick={()=>setIsSelectorOpen(!isSelectorOpen)}
         >
-          <Sparkle className='h-[25px]  mr-1' />
+          <Sparkle className='h-[25px] mr-1 group-hover:text-teal-500 text-teal-400' />
           <div 
             className='my-auto '
           >
@@ -53,23 +55,25 @@ export default function CommonMenu() {
         </div>
       </div>
       <Link
-        className=' pr-4 w-fit flex hover:text-zinc-800 text-zinc-500'
-        href={`/search/story`}
+        className='group pr-12 w-fit flex hover:text-zinc-900 text-zinc-500'
+        href={`/search`}
       >
-        <BookOpen className='h-[25px]  mr-1' />
+        <Music className='h-[25px] mr-1 group-hover:text-rose-500 text-rose-400' />
         <div className='my-auto '>
-          {'ストーリー検索'}
+          {'楽曲検索'}
         </div>
       </Link>
     </div>
-    <div className='flex flex-col mt-8 gap-2 text-sm'>
-      <div className=' pr-4  flex hover:text-zinc-800 text-zinc-500'>
+    <div className='flex flex-col mt-8 gap-2 text-sm w-fit'>
+      <Link className=' pr-4  flex hover:text-zinc-800 text-zinc-500'
+        href={`/about`}
+      >
         <Info className='h-[22px]  mr-1' />
         <div className='flex my-auto tracking-normal'>
           {'このサイトについて'}
         </div>
-      </div>
-      <div className=' pr-4  flex hover:text-zinc-800 text-zinc-500'>
+      </Link>
+      <div className=' pr-4  flex hover:text-zinc-800 text-zinc-500 w-full'>
         <MessageCircleQuestion className='h-[22px]  mr-1' />
         <div className='flex my-auto tracking-normal'>
           {'Q&A'}
