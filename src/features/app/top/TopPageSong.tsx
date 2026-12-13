@@ -11,7 +11,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Music } from "lucide-react";
+import { Music, ArrowRight } from "lucide-react";
+import Link from 'next/link';
 
 export default function TopPageSong({ }: { }) {
 
@@ -34,6 +35,27 @@ export default function TopPageSong({ }: { }) {
         px-0 tablet:px-2
       `}>
         <SongCarousel carouselId='toppage' songArray={displaySongData} displaySongCnt={4} displayArtist={true} useArtistBadge={2} displayReleaseDate={true} useBadgeShortName={1} />
+      </div>
+      <div className='flex mt-0 pr-2 tablet:pr-2'>
+        <Link
+          className='
+            flex flex-wrap py-1 ml-auto  px-2 tablet:px-5 rounded-full bg-gray-200 items-center w-fit h-fit
+            font-mono text-xs mobileL:text-sm tablet:text-base 
+            transition-all duration-300
+            hover:ring-2 hover:ring-zinc-600 hover:ring-offset-2 hover:bg-zinc-200
+            active:scale-90
+          '
+          href={{ pathname: '/search', query: {f: 'sbsc'}}}
+        >
+          <span className='ml-1'>{'サブスク配信中の全'}</span>
+          <span className='mx-[2px] font-bold'>{subscSongs.length}</span>
+          <span className='mr-1'>{`曲を見る`}</span>
+          <span className=''>
+            <ArrowRight 
+              className=' w-[22px] tablet:w-[24px]'
+            />
+          </span>
+        </Link>
       </div>
     </CardContent>
   </Card>)
