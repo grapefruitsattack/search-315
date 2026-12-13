@@ -100,7 +100,7 @@ export default function UnitPageMain({ unitId, type }
       </div>
       <Accordion>
         <AccordionItem value="item-1">
-          <AccordionTrigger className='hover:bg-gray-100'>
+          <AccordionTrigger className='hover:bg-gray-200 bg-gray-100'>
             <div 
                 className="flex items-center
                   text-lg mobileL:text-xl w-full h-full

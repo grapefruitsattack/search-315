@@ -61,7 +61,7 @@ export default function UnitPageOther({ unitId,unitMember }: { unitId: string; u
 
   return (
   <div className="flex flex-col gap-10">
-    <Card className="shadow-lg ">
+    <Card className="shadow-lg " id="unit-video">
       <CardHeader>
         <div 
           className="flex items-center w-full py-2 pl-4
@@ -110,7 +110,7 @@ export default function UnitPageOther({ unitId,unitMember }: { unitId: string; u
         </CardContent>
       </Card>
     {/* ライブ情報 */}
-    <Card className="shadow-lg ">
+    <Card className="shadow-lg " id="unit-live">
       <CardHeader>
         <div 
           className="flex items-center w-full py-2 pl-4

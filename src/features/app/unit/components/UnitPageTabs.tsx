@@ -6,6 +6,8 @@ import {
   Music,
   BookOpen,
   Sparkles,
+  SquarePlay,
+  MicVocal
 } from 'lucide-react';
 import singingMaster from '@/data/singingMaster.json';
 
@@ -16,14 +18,14 @@ const sections = [
     icon: Music,
   },
   {
-    id: 'unit-story',
-    label: 'ストーリー',
-    icon: BookOpen,
+    id: 'unit-video',
+    label: '動画',
+    icon: SquarePlay,
   },
   {
-    id: 'unit-other',
-    label: 'その他',
-    icon: Sparkles,
+    id: 'unit-live',
+    label: 'ライブ',
+    icon: MicVocal,
   },
 ] as const;
 
@@ -83,6 +85,10 @@ export default function UnitPageTabs({unitId}:{unitId:string}) {
           ? 66
           : 58
         : 0;
+    const stickyTitleHeight :number =
+      window.innerWidth < 1000
+          ? 40
+          : 36;
 
     const rect = element.getBoundingClientRect();
 
@@ -91,6 +97,7 @@ export default function UnitPageTabs({unitId}:{unitId:string}) {
         window.scrollY +
         rect.top -
         headerHeight -
+        (isSticky?stickyTitleHeight:0) -
         10 -
         48, // セクションナビ自身の高さ
       behavior: 'smooth',
@@ -195,11 +202,11 @@ export default function UnitPageTabs({unitId}:{unitId:string}) {
                   onClick={() => scrollToSection(section.id)}
                   className={`
                     flex flex-1 items-center justify-center
-                    bg-white transition-all duration-300 border-2
+                    transition-all duration-300 border-2
                     ${
                       activeSection === section.id
-                        ? 'font-bold border-blue-500'
-                        : 'text-gray-600 border-white'
+                        ? 'font-bold text-zinc-50 bg-zinc-700'
+                        : 'text-zinc-600 border-white bg-white'
                     }
                   `}
                 >

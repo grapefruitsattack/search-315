@@ -27,17 +27,17 @@ export default function UnitPageMusic({ unitId,unitMember }: { unitId: string; u
       </div>
     </CardHeader>
     <CardContent className='py-4'>
-    <UnitPageMemberTabController
-      unitId={unitId}
-      unitMember={unitMember}
-    >
-      {(member) =>
-        member === 'unit'
-          ? <UnitMusic unitId={unitId} />
-          : <IdolMusic idolId={member} />
-      }
+      <UnitPageMemberTabController
+        unitId={unitId}
+        unitMember={unitMember}
+      >
+        {(member) =>
+          member === 'unit'
+            ? <UnitMusic unitId={unitId} />
+            : <IdolMusic idolId={member} />
+        }
 
-    </UnitPageMemberTabController>
+      </UnitPageMemberTabController>
     </CardContent>
     </Card>);
 }

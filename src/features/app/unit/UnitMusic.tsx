@@ -6,7 +6,7 @@ import songMaster from '@/data/songMaster.json';
 import songInfoAsc from '@/data/songInfoAsc.json'
 import type { SongMaster } from '@/data/types';
 import SongCarousel from "@/features/common/components/SongCarousel";
-import { Music2 } from "lucide-react";
+import { Music2,ArrowRight } from "lucide-react";
 
 export default function UnitMusic({ unitId }: { unitId: string; }) {
 
@@ -121,35 +121,29 @@ export default function UnitMusic({ unitId }: { unitId: string; }) {
 
 
   {/* 検索 */}
-        <div className="flex justify-center m-auto pt-12">
-            <Link 
-          href={{ pathname: '/search', query: {q: unitId}}}
-          className='
-                flex p-0.5 bg-gradient-to-r from-indigo-300 to-emerald-300 items-center 
-                hover:drop-shadow-xl cursor-pointer select-none
-                transition-all duration-500 ease-out
-                '
-            >
-                <div
-                    className='flex flex-row
-                        bg-gradient-to-r from-indigo-50 to-emerald-50 
-                        border-2 border-white
-                        text-teal-700
-                        font-sans tablet:text-base text-sm
-                        p-1 items-center w-[70vw] justify-center'
-                >
-                    <div className='pr-2'>
-                      <span className="font-bold">
-                      {unitName}
-                      </span>
-                      <span className="">
-                      {'の他の楽曲を見つける'}
-                      </span>
-                    </div>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20"><path d="M11 2C15.968 2 20 6.032 20 11C20 15.968 15.968 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2ZM11 18C14.8675 18 18 14.8675 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18ZM19.4853 18.0711L22.3137 20.8995L20.8995 22.3137L18.0711 19.4853L19.4853 18.0711Z" fill="currentColor"></path></svg>
-               
-                </div>
-            </Link>
-        </div>
+    <div className='flex mt-0 pr-2 tablet:pr-2'>
+      <Link
+        className='
+          flex flex-wrap py-1 ml-auto gap-1 px-2 tablet:px-5 rounded-full bg-gray-200 items-center w-fit h-fit
+          font-mono text-xs mobileL:text-sm tablet:text-base 
+          transition-all duration-300
+          hover:ring-2 hover:ring-zinc-600 hover:ring-offset-2 hover:bg-zinc-200
+          active:scale-90
+        '
+        href={{ pathname: '/search', query: {q: unitId}}}
+      >
+        <span className="font-bold">
+        {unitName}
+        </span>
+        <span className="">
+        {'の他の楽曲を見つける'}
+        </span>
+        <span className=''>
+          <ArrowRight 
+            className=' w-[22px] tablet:w-[24px]'
+          />
+      </span>
+      </Link>
+    </div>
     </>);
 }
