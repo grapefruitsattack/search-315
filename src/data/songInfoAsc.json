@@ -45574,5 +45574,293 @@
     "singingInfoId": "CLF03",
     "releaseDate": "20270224",
     "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "DRS02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "ALT02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "BEI01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "DBL02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "FRM01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "SAI01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "HIJ02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "HIJ03",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "SSK02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "CFP02",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "MFM01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "SEM01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "SEM03",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "FLG03",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "LGN01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "LGN03",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJISP",
+    "songId": "AJISP_1",
+    "singingInfoId": "CLF01",
+    "releaseDate": "20270303",
+    "type": "t"
+  },
+  {
+    "trackNo": 2,
+    "albumId": "AJISP",
+    "songId": "AJISP_2",
+    "singingInfoId": "JUP03",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "AJISP",
+    "songId": "AJISP_3",
+    "singingInfoId": "DRS02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "AJISP",
+    "songId": "AJISP_4",
+    "singingInfoId": "ALT02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 5,
+    "albumId": "AJISP",
+    "songId": "AJISP_5",
+    "singingInfoId": "BEI01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 6,
+    "albumId": "AJISP",
+    "songId": "AJISP_6",
+    "singingInfoId": "DBL02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 7,
+    "albumId": "AJISP",
+    "songId": "AJISP_7",
+    "singingInfoId": "FRM01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 8,
+    "albumId": "AJISP",
+    "songId": "AJISP_8",
+    "singingInfoId": "SAI01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 9,
+    "albumId": "AJISP",
+    "songId": "AJISP_9",
+    "singingInfoId": "HIJ02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 10,
+    "albumId": "AJISP",
+    "songId": "AJISP_10",
+    "singingInfoId": "HIJ03",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 11,
+    "albumId": "AJISP",
+    "songId": "AJISP_11",
+    "singingInfoId": "SSK02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 12,
+    "albumId": "AJISP",
+    "songId": "AJISP_12",
+    "singingInfoId": "CFP02",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 13,
+    "albumId": "AJISP",
+    "songId": "AJISP_13",
+    "singingInfoId": "MFM01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 14,
+    "albumId": "AJISP",
+    "songId": "AJISP_14",
+    "singingInfoId": "SEM01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 15,
+    "albumId": "AJISP",
+    "songId": "AJISP_15",
+    "singingInfoId": "SEM03",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 16,
+    "albumId": "AJISP",
+    "songId": "AJISP_16",
+    "singingInfoId": "FLG03",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 17,
+    "albumId": "AJISP",
+    "songId": "AJISP_17",
+    "singingInfoId": "LGN01",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 18,
+    "albumId": "AJISP",
+    "songId": "AJISP_18",
+    "singingInfoId": "LGN03",
+    "releaseDate": "20270303",
+    "type": "sver"
+  },
+  {
+    "trackNo": 19,
+    "albumId": "AJISP",
+    "songId": "AJISP_19",
+    "singingInfoId": "CLF01",
+    "releaseDate": "20270303",
+    "type": "sver"
   }
 ]
