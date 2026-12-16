@@ -70,64 +70,122 @@ function getLyricJsx(
           </div>
         )
     }else if(enableCharHighlight&&currentRowSeq===startRow){
-      type SelectableUnit = {
-        index: number;
-        text: string;
-        ruby?: string;
-      };
-      const units: SelectableUnit[] = [];
-      let unitIndex = 1;
-      rowList.forEach(item => {
-        if (item.ruby) {
+
+    type SelectableUnit = {
+      index?: number;
+      text: string;
+      ruby?: string;
+    };
+
+    const units: SelectableUnit[] = [];
+    let unitIndex = 1;
+
+    // 表示順に文字を登録（スペースはindexを持たない）
+    rowList.forEach(item => {
+      if (item.ruby) {
+        units.push({
+          index: unitIndex++,
+          text: item.lyric,
+          ruby: item.ruby,
+        });
+        return;
+      }
+
+      item.lyric.split('').forEach(char => {
+        if (char === ' ' || char === '　') {
           units.push({
-            index: unitIndex++,
-            text: item.lyric,
-            ruby: item.ruby,
+            text: char,
           });
           return;
         }
-        item.lyric.split('').forEach(char => {
-          units.push({
-            index: unitIndex++,
-            text: char,
-          });
+
+        units.push({
+          index: unitIndex++,
+          text: char,
         });
       });
-      const lyricCharList: JSX.Element[] = [];
-      units.forEach(unit => {
-        const currentCharSeq = unit.index;
+    });
+
+    const lyricCharList: JSX.Element[] = [];
+
+    units.forEach((unit, unitPosition) => {
+      const currentCharSeq = unit.index;
+
+      // 選択対象の文字かどうか
+      const isSelected =
+        currentCharSeq !== undefined &&
+        startChar <= currentCharSeq &&
+        currentCharSeq <= endChar;
+
+      // スペースの場合、前後の選択状態を確認
+      if (currentCharSeq === undefined) {
+        const prevUnit = units
+          .slice(0, unitPosition)
+          .reverse()
+          .find(x => x.index !== undefined);
+
+        const nextUnit = units
+          .slice(unitPosition + 1)
+          .find(x => x.index !== undefined);
+
+        const isSpaceSelected =
+          prevUnit?.index !== undefined &&
+          nextUnit?.index !== undefined &&
+          startChar <= prevUnit.index &&
+          prevUnit.index <= endChar &&
+          startChar <= nextUnit.index &&
+          nextUnit.index <= endChar;
+
         lyricCharList.push(
-          <div
-            key={currentCharSeq}
+          <span
+            key={`space-${unitPosition}`}
             className={`
-              mt-auto 
-              ${startChar < currentCharSeq && currentCharSeq < endChar
-                && 'bg-green-200 text-gray-800 font-bold'}
-              ${startChar === currentCharSeq
-                && 'bg-green-200 rounded-l-md text-gray-800 font-bold'}
-              ${endChar === currentCharSeq
-                && 'bg-green-200 rounded-r-md text-gray-800 font-bold '}
-              ${startChar > currentCharSeq && currentCharSeq > endChar
-                && 'text-gray-400'}
+              mt-auto
+              ${isSpaceSelected && 'bg-green-200 text-gray-800 font-bold'}
             `}
           >
-            {unit.ruby
-              ? (
-                <ruby className="[ruby-align:center]">
-                  {unit.text}
-                  <rp>(</rp>
-                  <rt className={`${['WT10_1'].includes(lyricId)&&'mb-[2px]'}`}>{unit.ruby}</rt>
-                  <rp>)</rp>
-                </ruby>
-              )
-              :unit.text===' '
-                ?'\u00A0'
-                :unit.text
-            }
-          </div>
+            {unit.text === '　' ? '\u3000' : '\u00A0'}
+          </span>
         );
-      })
-      lyricList.push(<div key={currentRowSeq} className="flex flex-wrap gap-y-2">{lyricCharList}</div>)
+
+        return;
+      }
+
+      lyricCharList.push(
+        <div
+          key={currentCharSeq}
+          className={`
+            mt-auto
+            ${startChar < currentCharSeq && currentCharSeq < endChar
+              && 'bg-green-200 text-gray-800 font-bold'}
+            ${startChar === currentCharSeq
+              && 'bg-green-200 rounded-l-md text-gray-800 font-bold'}
+            ${endChar === currentCharSeq
+              && 'bg-green-200 rounded-r-md text-gray-800 font-bold'}
+          `}
+        >
+          {unit.ruby
+            ? (
+              <ruby className="[ruby-align:center]">
+                {unit.text}
+                <rp>(</rp>
+                <rt className={`${['WT10_1'].includes(lyricId) && 'mb-[2px]'}`}>
+                  {unit.ruby}
+                </rt>
+                <rp>)</rp>
+              </ruby>
+            )
+            : unit.text
+          }
+        </div>
+      );
+    });
+
+    lyricList.push(
+      <div key={currentRowSeq} className="flex flex-wrap gap-y-2">
+        {lyricCharList}
+      </div>
+    );
     }else{
       lyricList.push(
         <div 

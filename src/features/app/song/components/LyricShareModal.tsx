@@ -162,8 +162,10 @@ export const LyricShareModal = (
     text: string;
     ruby?: string;
   };
+
   const selectableUnits: SelectableUnit[] = [];
   let unitIndex = 1;
+
   selectedRowData.forEach(item => {
     if (item.ruby) {
       selectableUnits.push({
@@ -173,7 +175,11 @@ export const LyricShareModal = (
       });
       return;
     }
+
     item.lyric.split('').forEach(char => {
+      // 半角・全角スペースは選択対象にしない
+      if (char === ' ' || char === '　') return;
+
       selectableUnits.push({
         index: unitIndex++,
         text: char,
@@ -181,58 +187,124 @@ export const LyricShareModal = (
     });
   });
   const lyricCharList: JSX.Element[] = [];
-  selectableUnits.forEach(unit => {
-    const currentCharSeq = unit.index;
-    lyricCharList.push(
-      <button
-        key={currentCharSeq}
-        className={`text-3xl
-          mt-auto hover:bg-green-200
-          ${selectionStep==='charEnd' && selectedChars.startChar === currentCharSeq
-            && 'bg-green-200 rounded'
-          }
-          ${selectionStep==='charSelected' && selectedChars.startChar < currentCharSeq && currentCharSeq < selectedChars.endChar
-            && 'bg-green-200'}
-          ${selectionStep==='charSelected' && selectedChars.startChar === currentCharSeq
-            && 'bg-green-200 rounded-l-md '}
-          ${selectionStep==='charSelected' && selectedChars.endChar === currentCharSeq
-            && 'bg-green-200 rounded-r-md '}
-        `}
-        onClick={() => {
 
-          if (selectionStep === 'charStart'||selectionStep === 'charSelected') {
-            setSelectedChars({startChar:currentCharSeq,endChar:currentCharSeq});
-            setSelectionStep('charEnd');
-          }
+  let displayIndex = 0;
 
-          if (selectionStep === 'charEnd') {
-            const startChar = selectedChars.startChar;
-            setSelectedChars({
-              startChar: Math.min(startChar, currentCharSeq),
-              endChar: Math.max(startChar, currentCharSeq),
-            });
-            setSelectionStep('charSelected');
-          }
-        }}
-      >
-        {unit.ruby
-          ? (
-            <ruby>
-              {unit.text}
-              <rp>(</rp>
-              <rt  className={`${['WT10_1'].includes(song.lyric)&&'mb-[2px]'}`}>
-                {unit.ruby}
-              </rt>
-              <rp>)</rp>
-            </ruby>
-          )
-          :unit.text===' '
-            ?'\u00A0'
-            :unit.text
-        }
-      </button>
-    );
-  })
+  selectedRowData.forEach((item, itemIndex) => {
+    if (item.ruby) {
+      const unit = selectableUnits.find(
+        x => x.ruby === item.ruby && x.text === item.lyric
+      );
+
+      if (!unit) return;
+
+      const currentCharSeq = unit.index;
+
+      lyricCharList.push(
+        <button
+          key={`ruby-${itemIndex}`}
+          className={`text-3xl mt-auto hover:bg-green-200
+            ${selectionStep === 'charEnd' && selectedChars.startChar === currentCharSeq
+              && 'bg-green-200 rounded'}
+            ${selectionStep === 'charSelected' && selectedChars.startChar < currentCharSeq && currentCharSeq < selectedChars.endChar
+              && 'bg-green-200'}
+            ${selectionStep === 'charSelected' && selectedChars.startChar === currentCharSeq
+              && 'bg-green-200 rounded-l-md'}
+            ${selectionStep === 'charSelected' && selectedChars.endChar === currentCharSeq
+              && 'bg-green-200 rounded-r-md'}
+          `}
+          onClick={() => {
+            if (selectionStep === 'charStart' || selectionStep === 'charSelected') {
+              setSelectedChars({
+                startChar: currentCharSeq,
+                endChar: currentCharSeq,
+              });
+              setSelectionStep('charEnd');
+            } else if (selectionStep === 'charEnd') {
+              const startChar = selectedChars.startChar;
+              setSelectedChars({
+                startChar: Math.min(startChar, currentCharSeq),
+                endChar: Math.max(startChar, currentCharSeq),
+              });
+              setSelectionStep('charSelected');
+            }
+          }}
+        >
+          <ruby>
+            {unit.text}
+            <rp>(</rp>
+            <rt className={`${['WT10_1'].includes(song.lyric) && 'mb-[2px]'}`}>
+              {unit.ruby}
+            </rt>
+            <rp>)</rp>
+          </ruby>
+        </button>
+      );
+      return;
+    }
+
+    let isSelected = false;
+    item.lyric.split('').forEach((char, charIndex) => {
+      // スペースは表示するが、選択ボタンにはしない
+      if (char === ' ' || char === '　') {
+        lyricCharList.push(
+          <span
+            key={`space-${itemIndex}-${charIndex}`}
+            className={`text-3xl mt-auto ${isSelected && 'bg-green-200'}`}
+          >
+            {'\u00A0'}
+          </span>
+        );
+        return;
+      }
+
+      const unit = selectableUnits[displayIndex];
+      displayIndex++;
+
+      if (!unit) return;
+
+      const currentCharSeq = unit.index;
+
+      isSelected =
+        selectionStep === 'charSelected'
+        && selectedChars.startChar <= currentCharSeq
+        && currentCharSeq <= selectedChars.endChar;
+
+      lyricCharList.push(
+        <button
+          key={`char-${itemIndex}-${charIndex}`}
+          className={`text-3xl mt-auto hover:bg-green-200
+            ${selectionStep === 'charEnd' && selectedChars.startChar === currentCharSeq
+              && 'bg-green-200 rounded'}
+            ${selectionStep === 'charSelected' && selectedChars.startChar < currentCharSeq && currentCharSeq < selectedChars.endChar
+              && 'bg-green-200'}
+            ${selectionStep === 'charSelected' && selectedChars.startChar === currentCharSeq
+              && 'bg-green-200 rounded-l-md'}
+            ${selectionStep === 'charSelected' && selectedChars.endChar === currentCharSeq
+              && 'bg-green-200 rounded-r-md'}
+          `}
+          onClick={() => {
+            if (selectionStep === 'charStart' || selectionStep === 'charSelected') {
+              setSelectedChars({
+                startChar: currentCharSeq,
+                endChar: currentCharSeq,
+              });
+              setSelectionStep('charEnd');
+            } else if (selectionStep === 'charEnd') {
+              const startChar = selectedChars.startChar;
+              setSelectedChars({
+                startChar: Math.min(startChar, currentCharSeq),
+                endChar: Math.max(startChar, currentCharSeq),
+              });
+              setSelectionStep('charSelected');
+            }
+          }}
+        >
+          {unit.text}
+        </button>
+      );
+    });
+  });
   // #endregion 歌詞表示部分(文字選択)
 
 
