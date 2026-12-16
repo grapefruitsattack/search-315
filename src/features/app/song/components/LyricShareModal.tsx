@@ -245,14 +245,26 @@ export const LyricShareModal = (
 
     let isSelected = false;
     item.lyric.split('').forEach((char, charIndex) => {
-      // スペースは表示するが、選択ボタンにはしない
+      // スペースは表示するが、選択対象にはしない
       if (char === ' ' || char === '　') {
+        const prevUnit = selectableUnits[displayIndex - 1];
+        const nextUnit = selectableUnits[displayIndex];
+
+        const isSpaceSelected =
+          selectionStep === 'charSelected' &&
+          prevUnit !== undefined &&
+          nextUnit !== undefined &&
+          selectedChars.startChar <= prevUnit.index &&
+          prevUnit.index <= selectedChars.endChar &&
+          selectedChars.startChar <= nextUnit.index &&
+          nextUnit.index <= selectedChars.endChar;
+
         lyricCharList.push(
           <span
             key={`space-${itemIndex}-${charIndex}`}
-            className={`text-3xl mt-auto ${isSelected && 'bg-green-200'}`}
+            className={`text-3xl mt-auto ${isSpaceSelected ? 'bg-green-200' : ''}`}
           >
-            {'\u00A0'}
+            {char === '　' ? '\u3000' : '\u00A0'}
           </span>
         );
         return;
@@ -264,11 +276,6 @@ export const LyricShareModal = (
       if (!unit) return;
 
       const currentCharSeq = unit.index;
-
-      isSelected =
-        selectionStep === 'charSelected'
-        && selectedChars.startChar <= currentCharSeq
-        && currentCharSeq <= selectedChars.endChar;
 
       lyricCharList.push(
         <button
