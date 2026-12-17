@@ -192,9 +192,8 @@ export const LyricShareModal = (
 
   selectedRowData.forEach((item, itemIndex) => {
     if (item.ruby) {
-      const unit = selectableUnits.find(
-        x => x.ruby === item.ruby && x.text === item.lyric
-      );
+      const unit = selectableUnits[displayIndex];
+      displayIndex++;
 
       if (!unit) return;
 
