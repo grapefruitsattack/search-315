@@ -104,7 +104,7 @@ export default function SongContent({ result }: { result: SongMaster }) {
       ">
         <div 
           className="
-            flex items-center w-full ml-2
+            flex items-center w-fit ml-2
             text-2xl font-mono
             text-white
             cursor-pointer lg:cursor-auto 

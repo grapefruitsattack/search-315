@@ -271,7 +271,7 @@ export default function LyricShareResult(
       <div className="mb-2 bg-gradient-to-r from-zinc-500 tablet:from-60% from-90% rounded">
         <div 
           className="
-            flex items-center w-full ml-2
+            flex items-center w-fit ml-2
             text-2xl font-mono
             text-white
             cursor-pointer lg:cursor-auto 

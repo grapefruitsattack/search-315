@@ -114,7 +114,7 @@ export default async function StoryDetailedPage(
     <SetLocalDateCookie />
       <div 
         className="
-          flex items-center w-full ml-2
+          flex items-center w-fit ml-2
           text-sm tablet:text-xl font-mono
           text-white py-[1px] tablet:py-0
           gap-1"

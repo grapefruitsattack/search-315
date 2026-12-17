@@ -52,8 +52,8 @@ const CommonPage = ({ children }: Props )=> {
         <div className="w-full pc:w-[calc(100%-240px)] ml-auto h-12">
           <button className="flex w-full h-full bg-indigo-200 
             transition-all duration-100
-            hover:outline-indigo-400 hover:outline-4 
-            outline-none outline-indigo-600/30 outline-offset-0"
+            hover:border-indigo-400 hover:border-4 
+            border-0 border-indigo-600/30 border-offset-0"
             onClick={()=>{
               window.scrollTo({
                 top: 0,
