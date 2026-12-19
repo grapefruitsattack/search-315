@@ -63,8 +63,13 @@ export default function CommonFooterContents() {
           />
           <div className="mx-auto text-[0.60rem]">{'JASRAC許諾第J260643396号'}</div>
         </div>
-        <div className='flex mx-auto px-4 my-2 tablet:text-sm text-xs '>
-          {'各ページに掲載された歌詞・動画サムネイル画像に関する著作権は、各レコード会社・アーティスト・アップロード者などに帰属します。'}
+        <div className='flex flex-col mx-auto px-4 my-2 tablet:text-sm text-xs gap-1'>
+          <p>
+          {'各ページに掲載された歌詞および動画サムネイル画像に関する著作権は、各レコード会社・アーティスト・アップロード者などに帰属します。'}
+          </p>
+          <p>
+          {'当サイトをスクショされる際は、「歌詞」「動画サムネイル」の転載にならないようご注意ください。'}
+          </p>
         </div>
         <div className='flex mx-auto px-4 my-2 tablet:text-sm text-xs'>
           {'当サイトは個人によるファンサイトです。「アイドルマスターSideM」公式とは一切関係ございません。当サイトに関するご質問等はすべて運営者までお問い合わせください。'}

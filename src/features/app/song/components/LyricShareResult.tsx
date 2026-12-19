@@ -11,7 +11,7 @@ import GetSongOtherVersion from '@/features/common/utils/GetSongOtherVersion';
 import {GetArtistJsx,GetArtistBadgeInfo} from '@/features/common/utils/ArtistUtils';
 import IdolBadge from '@/features/common/components/IdolBadge';
 import { Skeleton } from '@/components/ui/skeleton';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Info } from 'lucide-react';
 
 const SubscButton = dynamic(() => import("@/features/common/components/SubscButton"), {ssr: false,});
 
@@ -272,18 +272,18 @@ export default function LyricShareResult(
         <div 
           className="
             flex items-center w-fit ml-2
-            text-2xl font-mono
+            text-xl font-mono
             text-white
             cursor-pointer lg:cursor-auto 
               gap-2">
             <svg className="fill-white mr-1 " xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24">
             <path d="M80-80v-720q0-33 23.5-56.5T160-880h440q33 0 56.5 23.5T680-800v17q-24 11-44 27t-36 36v-80H160v527l47-47h393v-160q16 20 36 36t44 27v97q0 33-23.5 56.5T600-240H240L80-80Zm160-320h160v-80H240v80Zm520-80q-50 0-85-35t-35-85q0-50 35-85t85-35q11 0 21 2t19 5v-207h160v80h-80v240q0 50-35 85t-85 35Zm-520-40h280v-80H240v80Zm0-120h280v-80H240v80Zm-80 320v-480 480Z"/>
             </svg>
-          <p className="pr-6">{'この歌詞がスキ！'}</p>
+          <p className="pr-6">{'歌詞のココがスキ！'}</p>
         </div>
       </div>
 
-      <div className="mb-2 text-start align-middle gap-x-5">
+      <div className="mb-4 text-start align-middle gap-x-5">
         <div className='flex '>
           {/* アートワーク */}
           <div className={`row-span-6 w-[60px] inline-block relative`}>
@@ -310,7 +310,7 @@ export default function LyricShareResult(
 
             </div>
             <Link 
-              className="text-3xl mobileL:text-4xl tablet:text-5xl font-mono font-bold inline-block
+              className="text-2xl mobileL:text-3xl tablet:text-4xl font-mono font-bold inline-block
               text-gray-900
               underline underline-offset-2 decoration-gray-700
               decoration-2 hover:decoration-4
@@ -336,7 +336,6 @@ export default function LyricShareResult(
           </div>
         </div>
       </div>
-
       
       {lyricIsLoading
         ?<div className="flex flex-col gap-[4px]">
@@ -429,6 +428,16 @@ export default function LyricShareResult(
             
           </Link>
 
+        </div>
+        <div className="ml-2 mb-4 flex flex-wrap fill-red-600
+          text-sm font-sans text-gray-900 bg-gray-200 w-fit
+        ">
+          <p className="w-fit bg-gray-200">
+            <Info className="w-5 inline-block align-middle text-red-500 mr-1" />
+            <span className="align-middle">
+              スクショの際は、歌詞の転載にならないようご注意ください
+            </span>
+          </p>
         </div>
       </>
       }

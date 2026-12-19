@@ -8,6 +8,7 @@ import {
   useDisclosure, 
  } from "@chakra-ui/react";
 import {LyricShareModal} from "@/features/app/song/components/LyricShareModal";
+import { Info } from 'lucide-react';
 
 const NotoSansFont = Noto_Sans_JP({
   weight: "400",
@@ -135,6 +136,16 @@ export default function LyricPage({ song, lyric, lyricIsLoading }: { song: SongM
     </svg>
     {'歌詞'}
   </a>
+  <div className="ml-2 mb-2 flex flex-wrap fill-red-600
+    text-sm font-sans font-bold text-gray-900 bg-gray-200 w-fit
+  ">
+    <p className="w-fit bg-gray-200">
+      <Info className="w-5 inline-block align-middle text-red-500 mr-1" />
+      <span className="align-middle">
+        スクショの際は、歌詞の転載にならないようご注意ください
+      </span>
+    </p>
+  </div>
   {lyricIsLoading
     ?<div className="flex flex-col gap-[4px] tablet:mx-0 mx-2">
       <Skeleton className={`flex h-[20px] w-[60%] rounded`}>
