@@ -13,7 +13,6 @@ const dummySeriesId:string[]
         ,'OCM'
         ,'JTFB'
         ,''
-        ,'MTS' //TODO 該当アートワーク作成後削除
         ,'FBF' //TODO 該当アートワーク作成後削除
         ,'AJI' //TODO 該当アートワーク作成後削除
     ];
