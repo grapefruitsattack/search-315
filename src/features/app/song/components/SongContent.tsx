@@ -44,11 +44,12 @@ export default function SongContent({ result }: { result: SongMaster }) {
   const shouldFetch = result.lyric !== '';
 
   const { data, error, isLoading } = useSWR(
-    shouldFetch ? `/api/lyric/${result.lyric}/` : null,
+    shouldFetch ? `/api/lyric/${result.lyric}` : null,
     fetcher,
     {
       revalidateOnFocus: false,
       revalidateOnReconnect: false,
+      refreshInterval: 1200000, // 20分
       dedupingInterval: 600,
     }
   );

@@ -140,7 +140,7 @@ export default function LyricPage({ song, lyric, lyricIsLoading }: { song: SongM
     text-sm font-sans font-bold text-gray-900 bg-gray-200 w-fit
   ">
     <p className="w-fit bg-gray-200">
-      <Info className="w-5 inline-block align-middle text-red-500 mr-1" />
+      <Info className="w-4 inline-block align-middle text-red-500 mr-1" />
       <span className="align-middle">
         スクショの際は、歌詞の転載にならないようご注意ください
       </span>
