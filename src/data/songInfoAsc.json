@@ -45862,5 +45862,261 @@
     "singingInfoId": "CLF01",
     "releaseDate": "20270303",
     "type": "sver"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "DRS03",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "ALT01",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "BEI02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "DBL01",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "FRM03",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "SAI02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "SAI03",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "HIJ04",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "CFP01",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "CFP04",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "MFM03",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "SEM02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "FLG01",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "LGN02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 1,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_1",
+    "singingInfoId": "CLF02",
+    "releaseDate": "20270310",
+    "type": "t"
+  },
+  {
+    "trackNo": 2,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_2",
+    "singingInfoId": "JUP02",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 3,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_3",
+    "singingInfoId": "DRS03",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 4,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_4",
+    "singingInfoId": "ALT01",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 5,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_5",
+    "singingInfoId": "BEI02",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 6,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_6",
+    "singingInfoId": "DBL01",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 7,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_7",
+    "singingInfoId": "FRM03",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 8,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_8",
+    "singingInfoId": "SAI02",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 9,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_9",
+    "singingInfoId": "SAI03",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 10,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_10",
+    "singingInfoId": "HIJ04",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 11,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_11",
+    "singingInfoId": "CFP01",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 12,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_12",
+    "singingInfoId": "CFP04",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 13,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_13",
+    "singingInfoId": "MFM03",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 14,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_14",
+    "singingInfoId": "SEM02",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 15,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_15",
+    "singingInfoId": "FLG01",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 16,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_16",
+    "singingInfoId": "LGN02",
+    "releaseDate": "20270310",
+    "type": "sver"
+  },
+  {
+    "trackNo": 17,
+    "albumId": "AJIBI",
+    "songId": "AJIBI_17",
+    "singingInfoId": "CLF02",
+    "releaseDate": "20270310",
+    "type": "sver"
   }
 ]

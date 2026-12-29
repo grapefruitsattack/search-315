@@ -374,7 +374,7 @@
     "productId": "",
     "youtubeId": "2cxrGQ1q7ZU",
     "type": "sp",
-    "title": "『MOON NIGHTのせいにして』ライブ映像",
+    "title": "F@NCOMLIVE『MOON NIGHTのせいにして』ライブ映像",
     "livePerId": "FCL_BP_M"
   },
   {
@@ -572,5 +572,33 @@
     "type": "digest",
     "title": "F＠NTASTIC BATTLE FES ～Who goes first～ LIVE Blu-ray ダイジェスト",
     "livePerId": ""
+  },
+  {
+    "productId": "",
+    "youtubeId": "I7hUp44MEic",
+    "type": "sp",
+    "title": "【冒頭無料配信】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～　長野公演 DAY1昼",
+    "livePerId": "FBF_WSI_N_DAY1_M"
+  },
+  {
+    "productId": "",
+    "youtubeId": "I7hUp44MEic",
+    "type": "sp",
+    "title": "【冒頭無料配信】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～　長野公演 DAY1昼",
+    "livePerId": "FBF_WSI_N_DAY1_S"
+  },
+  {
+    "productId": "",
+    "youtubeId": "I7hUp44MEic",
+    "type": "sp",
+    "title": "【冒頭無料配信】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～　長野公演 DAY1昼",
+    "livePerId": "FBF_WSI_N_DAY2_M"
+  },
+  {
+    "productId": "",
+    "youtubeId": "I7hUp44MEic",
+    "type": "sp",
+    "title": "【冒頭無料配信】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～　長野公演 DAY1昼",
+    "livePerId": "FBF_WSI_N_DAY2_S"
   }
 ]

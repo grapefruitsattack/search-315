@@ -11170,5 +11170,773 @@
     "livePerId": "11TH_DAY2",
     "singingInfoId": "CLF02",
     "singingInfoName": "花園 百々人"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "JUP00",
+    "singingInfoName": "Jupiter"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "JUP01",
+    "singingInfoName": "天ヶ瀬 冬馬"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "JUP02",
+    "singingInfoName": "御手洗 翔太"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "JUP03",
+    "singingInfoName": "伊集院 北斗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "ALT00",
+    "singingInfoName": "Altessimo"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "ALT01",
+    "singingInfoName": "都築 圭"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "ALT02",
+    "singingInfoName": "神楽 麗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "BEI00",
+    "singingInfoName": "Beit"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "BEI01",
+    "singingInfoName": "鷹城 恭二"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "BEI02",
+    "singingInfoName": "ピエール"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "BEI03",
+    "singingInfoName": "渡辺 みのり"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "DBL00",
+    "singingInfoName": "W"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "DBL01",
+    "singingInfoName": "蒼井 悠介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "DBL02",
+    "singingInfoName": "蒼井 享介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP00",
+    "singingInfoName": "Café Parade"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP01",
+    "singingInfoName": "神谷 幸広"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP02",
+    "singingInfoName": "東雲 荘一郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP03",
+    "singingInfoName": "アスラン＝ベルゼビュートⅡ世"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP04",
+    "singingInfoName": "卯月 巻緒"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CFP05",
+    "singingInfoName": "水嶋 咲"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "MFM00",
+    "singingInfoName": "もふもふえん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "MFM01",
+    "singingInfoName": "岡村 直央"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "MFM02",
+    "singingInfoName": "橘 志狼"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "MFM03",
+    "singingInfoName": "姫野 かのん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "SEM00",
+    "singingInfoName": "S.E.M"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "SEM01",
+    "singingInfoName": "硲 道夫"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "SEM02",
+    "singingInfoName": "舞田 類"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "SEM03",
+    "singingInfoName": "山下 次郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CLF00",
+    "singingInfoName": "C.FIRST"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CLF01",
+    "singingInfoName": "天峰 秀"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CLF02",
+    "singingInfoName": "花園 百々人"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "singingInfoId": "CLF03",
+    "singingInfoName": "眉見 鋭心"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "JUP00",
+    "singingInfoName": "Jupiter"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "JUP01",
+    "singingInfoName": "天ヶ瀬 冬馬"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "JUP02",
+    "singingInfoName": "御手洗 翔太"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "JUP03",
+    "singingInfoName": "伊集院 北斗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "ALT00",
+    "singingInfoName": "Altessimo"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "ALT01",
+    "singingInfoName": "都築 圭"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "ALT02",
+    "singingInfoName": "神楽 麗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "BEI00",
+    "singingInfoName": "Beit"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "BEI01",
+    "singingInfoName": "鷹城 恭二"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "BEI02",
+    "singingInfoName": "ピエール"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "BEI03",
+    "singingInfoName": "渡辺 みのり"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "DBL00",
+    "singingInfoName": "W"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "DBL01",
+    "singingInfoName": "蒼井 悠介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "DBL02",
+    "singingInfoName": "蒼井 享介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP00",
+    "singingInfoName": "Café Parade"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP01",
+    "singingInfoName": "神谷 幸広"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP02",
+    "singingInfoName": "東雲 荘一郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP03",
+    "singingInfoName": "アスラン＝ベルゼビュートⅡ世"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP04",
+    "singingInfoName": "卯月 巻緒"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CFP05",
+    "singingInfoName": "水嶋 咲"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "MFM00",
+    "singingInfoName": "もふもふえん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "MFM01",
+    "singingInfoName": "岡村 直央"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "MFM02",
+    "singingInfoName": "橘 志狼"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "MFM03",
+    "singingInfoName": "姫野 かのん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "SEM00",
+    "singingInfoName": "S.E.M"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "SEM01",
+    "singingInfoName": "硲 道夫"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "SEM02",
+    "singingInfoName": "舞田 類"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "SEM03",
+    "singingInfoName": "山下 次郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CLF00",
+    "singingInfoName": "C.FIRST"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CLF01",
+    "singingInfoName": "天峰 秀"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CLF02",
+    "singingInfoName": "花園 百々人"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "singingInfoId": "CLF03",
+    "singingInfoName": "眉見 鋭心"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "JUP00",
+    "singingInfoName": "Jupiter"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "JUP01",
+    "singingInfoName": "天ヶ瀬 冬馬"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "JUP02",
+    "singingInfoName": "御手洗 翔太"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "JUP03",
+    "singingInfoName": "伊集院 北斗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "ALT00",
+    "singingInfoName": "Altessimo"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "ALT01",
+    "singingInfoName": "都築 圭"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "ALT02",
+    "singingInfoName": "神楽 麗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "BEI00",
+    "singingInfoName": "Beit"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "BEI01",
+    "singingInfoName": "鷹城 恭二"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "BEI02",
+    "singingInfoName": "ピエール"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "BEI03",
+    "singingInfoName": "渡辺 みのり"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "DBL00",
+    "singingInfoName": "W"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "DBL01",
+    "singingInfoName": "蒼井 悠介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "DBL02",
+    "singingInfoName": "蒼井 享介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP00",
+    "singingInfoName": "Café Parade"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP01",
+    "singingInfoName": "神谷 幸広"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP02",
+    "singingInfoName": "東雲 荘一郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP03",
+    "singingInfoName": "アスラン＝ベルゼビュートⅡ世"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP04",
+    "singingInfoName": "卯月 巻緒"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CFP05",
+    "singingInfoName": "水嶋 咲"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "MFM00",
+    "singingInfoName": "もふもふえん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "MFM01",
+    "singingInfoName": "岡村 直央"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "MFM02",
+    "singingInfoName": "橘 志狼"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "MFM03",
+    "singingInfoName": "姫野 かのん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "SEM00",
+    "singingInfoName": "S.E.M"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "SEM01",
+    "singingInfoName": "硲 道夫"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "SEM02",
+    "singingInfoName": "舞田 類"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "SEM03",
+    "singingInfoName": "山下 次郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CLF00",
+    "singingInfoName": "C.FIRST"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CLF01",
+    "singingInfoName": "天峰 秀"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CLF02",
+    "singingInfoName": "花園 百々人"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "singingInfoId": "CLF03",
+    "singingInfoName": "眉見 鋭心"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "JUP00",
+    "singingInfoName": "Jupiter"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "JUP01",
+    "singingInfoName": "天ヶ瀬 冬馬"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "JUP02",
+    "singingInfoName": "御手洗 翔太"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "JUP03",
+    "singingInfoName": "伊集院 北斗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "ALT00",
+    "singingInfoName": "Altessimo"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "ALT01",
+    "singingInfoName": "都築 圭"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "ALT02",
+    "singingInfoName": "神楽 麗"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "BEI00",
+    "singingInfoName": "Beit"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "BEI01",
+    "singingInfoName": "鷹城 恭二"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "BEI02",
+    "singingInfoName": "ピエール"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "BEI03",
+    "singingInfoName": "渡辺 みのり"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "DBL00",
+    "singingInfoName": "W"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "DBL01",
+    "singingInfoName": "蒼井 悠介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "DBL02",
+    "singingInfoName": "蒼井 享介"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP00",
+    "singingInfoName": "Café Parade"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP01",
+    "singingInfoName": "神谷 幸広"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP02",
+    "singingInfoName": "東雲 荘一郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP03",
+    "singingInfoName": "アスラン＝ベルゼビュートⅡ世"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP04",
+    "singingInfoName": "卯月 巻緒"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CFP05",
+    "singingInfoName": "水嶋 咲"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "MFM00",
+    "singingInfoName": "もふもふえん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "MFM01",
+    "singingInfoName": "岡村 直央"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "MFM02",
+    "singingInfoName": "橘 志狼"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "MFM03",
+    "singingInfoName": "姫野 かのん"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "SEM00",
+    "singingInfoName": "S.E.M"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "SEM01",
+    "singingInfoName": "硲 道夫"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "SEM02",
+    "singingInfoName": "舞田 類"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "SEM03",
+    "singingInfoName": "山下 次郎"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CLF00",
+    "singingInfoName": "C.FIRST"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CLF01",
+    "singingInfoName": "天峰 秀"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CLF02",
+    "singingInfoName": "花園 百々人"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "singingInfoId": "CLF03",
+    "singingInfoName": "眉見 鋭心"
   }
 ]
