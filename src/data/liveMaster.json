@@ -1042,5 +1042,53 @@
     "perDate": "20260913",
     "officialPage": "https://idolmaster-official.jp/live_event/sidem11th/",
     "type": ""
+  },
+  {
+    "liveId": "FBF_WSI",
+    "perId": "N_DAY1_M",
+    "livePerId": "FBF_WSI_N_DAY1_M",
+    "displayLiveName": "バトルフェスWSI",
+    "displayPerName": "長野DAY1昼公演",
+    "liveName": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+    "perName": "長野DAY1昼公演",
+    "perDate": "20261226",
+    "officialPage": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+    "type": "3dlive"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "perId": "N_DAY1_S",
+    "livePerId": "FBF_WSI_N_DAY1_S",
+    "displayLiveName": "バトルフェスWSI",
+    "displayPerName": "長野DAY1夜公演",
+    "liveName": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+    "perName": "長野DAY1夜公演",
+    "perDate": "20261226",
+    "officialPage": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+    "type": "3dlive"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "perId": "N_DAY2_M",
+    "livePerId": "FBF_WSI_N_DAY2_M",
+    "displayLiveName": "バトルフェスWSI",
+    "displayPerName": "長野DAY2昼公演",
+    "liveName": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+    "perName": "長野DAY2昼公演",
+    "perDate": "20261227",
+    "officialPage": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+    "type": "3dlive"
+  },
+  {
+    "liveId": "FBF_WSI",
+    "perId": "N_DAY2_S",
+    "livePerId": "FBF_WSI_N_DAY2_S",
+    "displayLiveName": "バトルフェスWSI",
+    "displayPerName": "長野DAY2夜公演",
+    "liveName": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+    "perName": "長野DAY2夜公演",
+    "perDate": "20261227",
+    "officialPage": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/",
+    "type": "3dlive"
   }
 ]
