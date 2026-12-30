@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Cloudflare from 'cloudflare';
 
-export const dynamic = "force-static";
-export const revalidate = 86400;
+export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
 export async function GET(
@@ -30,7 +29,9 @@ export async function GET(
   },
   {
     headers: {
-      "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Vercel-CDN-Cache-Control":
+        "public, s-maxage=86400, stale-while-revalidate=604800",
       "Vercel-Cache-Tag": `lyric-${id}`,
     },
   });

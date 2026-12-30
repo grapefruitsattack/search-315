@@ -30,10 +30,11 @@ export default function SearchPage({ songId }: { songId: string }) {
     shouldFetch ? `/api/lyric/${result?.lyric}` : null,
     fetcher,
     {
+      revalidateOnMount: true,
+      revalidateIfStale: true,
       revalidateOnFocus: false,
-      revalidateOnReconnect: false,
-      refreshInterval: 1200000, // 20分
-      dedupingInterval: 600,
+      revalidateOnReconnect: true,
+      dedupingInterval: 60000, //1分
     }
   );
 
