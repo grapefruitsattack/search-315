@@ -6,6 +6,7 @@ import Script from 'next/script'
 import { Providers } from "@/app/providers";
 import ScriptGoogleAnalytics from "@/features/management/ScriptGoogleAnalytics";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
+import BackNavigationTracker from "@/features/common/components/BackNavigationTracker";
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -59,6 +60,7 @@ export default function RootLayout({
       <Providers>
       {children}
       <CookieConsentBanner />
+      <BackNavigationTracker />
       </Providers>
       <Script id="holder-js" src="//cdnjs.cloudflare.com/ajax/libs/holder/2.9.6/holder.js" strategy="lazyOnload">
       </Script>
