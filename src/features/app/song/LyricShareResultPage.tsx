@@ -8,7 +8,7 @@ import LyricShareResult from "./components/LyricShareResult";
 import { useEffect } from 'react';
 
 const fetcher = async (url: string) => {
-  const response = await fetch(url,{cache:'force-cache'});
+  const response = await fetch(url,{cache:'no-store'});
 
   if (!response.ok) {
     throw new Error('failed fetch');
