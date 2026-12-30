@@ -32,7 +32,7 @@ export default function SearchPage({ songId }: { songId: string }) {
     {
       revalidateOnMount: true,
       revalidateIfStale: true,
-      revalidateOnFocus: false,
+      revalidateOnFocus: true,
       revalidateOnReconnect: true,
       dedupingInterval: 1000,
     }

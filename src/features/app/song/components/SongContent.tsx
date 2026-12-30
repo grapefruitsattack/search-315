@@ -49,7 +49,7 @@ export default function SongContent({ result }: { result: SongMaster }) {
     {
       revalidateOnMount: true,
       revalidateIfStale: true,
-      revalidateOnFocus: false,
+      revalidateOnFocus: true,
       revalidateOnReconnect: true,
       dedupingInterval: 1000,
     }
