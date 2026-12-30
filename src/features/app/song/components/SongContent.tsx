@@ -47,11 +47,9 @@ export default function SongContent({ result }: { result: SongMaster }) {
     shouldFetch ? `/api/lyric/${result.lyric}` : null,
     fetcher,
     {
-      revalidateOnMount: true,
-      revalidateIfStale: true,
-      revalidateOnFocus: true,
-      revalidateOnReconnect: true,
-      dedupingInterval: 1000,
+      revalidateIfStale: false,
+      revalidateOnFocus: false,
+      revalidateOnReconnect: false
     }
   );
 
