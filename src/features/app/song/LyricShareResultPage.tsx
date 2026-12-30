@@ -34,7 +34,7 @@ export default function SearchPage({ songId }: { songId: string }) {
       revalidateIfStale: true,
       revalidateOnFocus: false,
       revalidateOnReconnect: true,
-      dedupingInterval: 60000, //1分
+      dedupingInterval: 1000,
     }
   );
 
