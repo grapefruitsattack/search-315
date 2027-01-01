@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import HeaderDrawerButton from './HeaderDrawerButton';
-import UserButton from "./UserButton";
+//import UserButton from "./UserButton";
 
 export default function CommonHeader() {
 
@@ -71,10 +71,9 @@ export default function CommonHeader() {
                 />
                 </Link>
             </code>
-            <div className="absolute right-2 pr-2" >
-            {/* @ts-ignore Server Component */}
-            <UserButton/>
-            </div>
+              {/* <div className="absolute right-2 pr-2" >
+                <UserButton/>
+              </div> */}
             </div>
         </div>
         </>

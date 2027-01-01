@@ -10,7 +10,7 @@ import Products from './Products'
 import Movie from './Movie'
 import SetLists from './SetLists'
 import Performer from './Performer'
-import StoryWithLive from "@/features/app/live/components/StoryWithLive";
+//import StoryWithLive from "@/features/app/live/components/StoryWithLive";
 import { LoaderIcon,MicVocal } from "lucide-react";
 
 export default function LiveContent({ selectedLivePerId,LiveData }: { selectedLivePerId:string,LiveData: LiveMaster[] }) {
@@ -172,7 +172,7 @@ export default function LiveContent({ selectedLivePerId,LiveData }: { selectedLi
             <Products results={Array.from(new Map(products.map((data) => [data.productId, data])).values())}/>
           </section>
         }
-        <div className="">
+        {/* <div className="">
           <Suspense fallback={      
             <div className="flex my-6 ">
               <LoaderIcon
@@ -184,7 +184,7 @@ export default function LiveContent({ selectedLivePerId,LiveData }: { selectedLi
           >
             <StoryWithLive livePerId={selectedLivePerId} liveId={selectedLiveData.liveId}/>
           </Suspense>
-      </div>
+        </div> */}
     </div>
     </>
   )

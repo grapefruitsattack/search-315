@@ -30,7 +30,7 @@ const Page = async ({
     return (
     <Suspense>
     <CommonPage>
-      <title>{ 'ストーリー検索結果 | サーチサイコー'}</title>
+      <title>{ '楽曲検索結果 | サーチサイコー'}</title>
       <Suspense fallback={<>{'story loading'}</>}>
       <section className="justify-start pl-0 pr-0 tablet:pr-4  pc:pl-2 pc:pr-8 bg-white lg:mx-auto font-mono h-full">
 

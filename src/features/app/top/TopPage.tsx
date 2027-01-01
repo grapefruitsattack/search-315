@@ -2,7 +2,7 @@
 import { Suspense } from "react";
 import TopPageAlbum from './TopPageAlbum';
 import TopPageSong from './TopPageSong';
-import TopPageStoryServer from './TopPageStoryServer';
+//import TopPageStoryServer from './TopPageStoryServer';
 import TopPageUnit from './TopPageUnit';
 import TopPageVideo from './TopPageVideo';
 
@@ -22,11 +22,11 @@ export default function TopPage({ }: { }) {
         <div>
           <TopPageSong/>
         </div>
-        <div>
+        {/* <div>
           <Suspense fallback={<>story loading</>}>
             <TopPageStoryServer/>
           </Suspense>
-        </div>
+        </div> */}
         <div>
           <TopPageVideo/>
         </div>

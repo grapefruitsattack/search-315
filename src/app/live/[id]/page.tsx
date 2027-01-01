@@ -6,7 +6,6 @@ import type { LiveMaster } from '@/data/types';
 import liveMaster from '@/data/liveMaster.json';
 import CommonPage from "@/features/common/components/common/CommonPage";
 import LiveContent from "@/features/app/live/components/LiveContent";
-import StoryWithLive from "@/features/app/live/components/StoryWithLive";
 
 export function generateStaticParams() {
   // return [

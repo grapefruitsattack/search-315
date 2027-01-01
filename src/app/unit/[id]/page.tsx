@@ -5,7 +5,6 @@ import { Suspense, cache } from "react";
 import type { SingingMaster } from '@/data/types';
 import singingMaster from '@/data/singingMaster.json';
 import CommonPage from "@/features/common/components/common/CommonPage";
-import UnitPageStoryServer from "@/features/app/unit/UnitPageStoryServer";
 import UnitPageTabs from "@/features/app/unit/components/UnitPageTabs";
 
 export function generateStaticParams() {

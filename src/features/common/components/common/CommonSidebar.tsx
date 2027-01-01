@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link';
 import Image from 'next/image';
-import UserButton from "./UserButton";
+//import UserButton from "./UserButton";
 import CommonMenu from "./CommonMenu";
 
 export default function CommonSidebar() {
@@ -24,9 +24,9 @@ export default function CommonSidebar() {
           className=" w-[150px] h-[50px]" 
           src="/search315_logo.svg" width="200" height="200" alt="ホームアイコン" />
       </Link>
-    <div className='pt-4'>
+    {/* <div className='pt-4'>
       <UserButton/>
-    </div>
+    </div> */}
     <CommonMenu />
   </div>
 </div>

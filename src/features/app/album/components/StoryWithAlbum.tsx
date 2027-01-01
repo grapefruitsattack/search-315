@@ -55,7 +55,7 @@ async function getData(
   });
 }
 
-export default async function StoryWithSong({ albumId }: { albumId: string }) {
+export default async function StoryWithAlbums({ albumId }: { albumId: string }) {
   const storyIds = relation_story_other.filter(data=>data.albumId===albumId).map(data=>data.storyId);
   const post = await getData(storyIds);
   const login = post.login;
