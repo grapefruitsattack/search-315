@@ -41,19 +41,8 @@ export async function GET(request: NextRequest) {
   }
 
   const fontData = await fontResponse.arrayBuffer();
-
-  console.log('Font loaded:', {
-    url: fontUrl,
-    size: fontData.byteLength,
-  });
   
   const contentType = fontResponse.headers.get('content-type');
-
-  console.log('Font response:', {
-    status: fontResponse.status,
-    contentType,
-    size: fontData.byteLength,
-  });
 
   const artworkUrl =
     `${origin}/artwork/${encodeURIComponent(artwork)}.png`;
@@ -121,130 +110,115 @@ export async function GET(request: NextRequest) {
           }}
         >
 
-          {/* ======================================
-              Header
-          ====================================== */}
+        {/* Header */}
+        <div
+          style={{
+            position: 'absolute',
+            top: '45px',
+            left: '340px',
+            right: '340px',
+
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+
+            gap: '12px',
+          }}
+        >
+          {/* Artwork */}
           <div
             style={{
-              position: 'absolute',
-
-              top: '50px',
-              left: '320px',
-              right: '320px',
+              width: '96px',
+              height: '96px',
 
               display: 'flex',
-              justifyContent: 'space-between',
+              flexShrink: 0,
+
+              borderRadius: '14px',
+              overflow: 'hidden',
             }}
           >
-
-            {/* ====================================
-                アートワーク
-            ==================================== */}
             <img
               src={artworkUrl}
-              width="80"
-              height="80"
+              width="96"
+              height="96"
               style={{
-                width: '80px',
-                height: '80px',
-
+                width: '96px',
+                height: '96px',
                 objectFit: 'cover',
-
-                borderRadius: '12px',
-
-                flexShrink: 0,
-
-                marginBottom: '24px',
               }}
-            />  
-
-            {/* ====================================
-                アーティスト
-            ==================================== */}
-            <div
-              style={{
-                width: '480px',
-
-                display: 'block',
-                marginLeft: '25px',
-                marginRight: '25px',
-
-                fontSize: '36px',
-                fontWeight: 400,
-                color: '#525252',
-
-                lineHeight: 1.35,
-
-                maxHeight: '110px',
-
-                overflow: 'hidden',
-
-                lineClamp: 2,
-
-              }}
-            >
-              {displayArtist}
-            </div>
-
+            />
           </div>
 
-
-          {/* ======================================
-              Main Content
-          ====================================== */}
+          {/* Artist */}
           <div
             style={{
-              position: 'absolute',
+              width: '500px',
 
-              top: '150px',
-              left: '320px',
-              right: '320px',
-              bottom: '280px',
+              display: 'block',
 
-              display: 'flex',
-              flexDirection: 'column',
-              
-              alignItems: 'center',
-              textAlign: 'center',
-              
-              justifyContent: 'center',
+              fontSize: '30px',
+              fontWeight: 400,
+              color: '#525252',
 
+              lineHeight: 1.4,
+
+              maxHeight: '90px',
+              overflow: 'hidden',
+
+              lineClamp: 2,
             }}
           >
-
-
-            {/* ====================================
-                曲名
-            ==================================== */}
-            <div
-              style={{
-                width: '560px',
-
-                display: 'block',
-
-                fontSize: fontSizeStr,
-                fontWeight: 400,
-
-                lineHeight: 1.25,
-
-                maxHeight: '190px',
-
-                overflow: 'hidden',
-
-                lineClamp: 3,
-                
-                justifyContent: 'center',
-
-                paddingLeft: '20px',
-                paddingRight: '40px',
-
-              }}
-            >
-              {songTitle}
-            </div>
-
-
+            {displayArtist}
           </div>
+        </div>
+
+
+        {/* Main Content */}
+        <div
+          style={{
+            position: 'absolute',
+
+            top: '160px',
+            left: '330px',
+            right: '330px',
+            bottom: '280px',
+
+            display: 'flex',
+            flexDirection: 'column',
+
+            alignItems: 'center',
+            justifyContent: 'center',
+
+            textAlign: 'center',
+          }}
+        >
+          {/* Song Title */}
+          <div
+            style={{
+              width: '540px',
+
+              display: 'block',
+
+              fontSize: fontSizeStr,
+              fontWeight: 400,
+
+              lineHeight: 1.25,
+
+              maxHeight: '190px',
+              overflow: 'hidden',
+
+              lineClamp: 3,
+
+              textAlign: 'center',
+
+              paddingLeft: '15px',
+              paddingRight: '15px',
+            }}
+          >
+            {songTitle}
+          </div>
+        </div>
 
         </div>
 
