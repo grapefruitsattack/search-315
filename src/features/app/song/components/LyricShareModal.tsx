@@ -16,6 +16,9 @@ import {
   useDisclosure, 
  } from "@chakra-ui/react";
 import {Tooltip} from "@chakra-ui/react";
+import { 
+  Share, ArrowRight, 
+} from 'lucide-react';
 
 const NotoSansFont = Noto_Sans_JP({
   weight: "400",
@@ -541,6 +544,7 @@ export const LyricShareModal = (
               <div className="flex gap-2 flex-wrap-reverse ml-auto mr-0">
                 <Button className="ml-auto mr-0"
                   size={'sm'}
+                  colorScheme='teal' variant='outline'
                   onClick={() => {
                     setSelectionStep('charStart');
                   }}
@@ -548,8 +552,9 @@ export const LyricShareModal = (
                 >
                   さらに細かく選択
                 </Button>
-                <Button className="ml-auto mr-0"
+                <Button className="ml-auto mr-0 "
                   size={'sm'}
+                  colorScheme='teal'
                   onClick={() => {
                     setShareText(`「${song.songTitle}」歌詞のココがスキ！  |  サーチサイコー\n#SideM #search315\n${createDefaultShareUrl(selectedRows,selectedChars)}`);
                     setSelectionStep('share');
@@ -562,6 +567,7 @@ export const LyricShareModal = (
                   {selectionStep === 'rowEnd' && '1行のみ共有'}
                   {(selectionStep === 'rowSelected')&&(selectedRows.startRow===selectedRows.endRow) && '1行のみ共有'}
                   {(selectionStep === 'rowSelected')&&(selectedRows.startRow!==selectedRows.endRow) && '歌詞を共有'}
+                  <Share width={17} className="ml-px text-white"/>
                 </Button>
               </div>
             }
@@ -584,13 +590,14 @@ export const LyricShareModal = (
                 </Button>
                 <Button className="ml-auto mr-0"
                   size={'sm'}
+                  colorScheme='teal'
                   onClick={() => {
                     setShareText(`「${song.songTitle}」歌詞のココがスキ！  |  サーチサイコー\n#SideM #search315\n${createDefaultShareUrl(selectedRows,selectedChars)}`);
                     setSelectionStep('share');
                   }}
                   disabled={['rowStart','rowEnd'].includes(selectionStep)}
                 >
-                  {'歌詞を共有'}
+                  {'歌詞を共有'}<Share width={17} className="ml-px text-white"/>
                 </Button>
               </div>
             }
