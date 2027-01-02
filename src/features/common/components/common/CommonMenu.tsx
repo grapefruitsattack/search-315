@@ -45,16 +45,16 @@ export default function CommonMenu() {
             const textColorCode = colorInfo?.textColor||'';
             const borderColorCode = colorInfo?.bgColor||'';
             return(
-              <Link 
+              <a 
                 key={index}
-                href={{ pathname: '/unit/'+result.singingInfoId }}
+                href={'/unit/'+result.singingInfoId }
                 style={{ '--bg-color': bgColorCode,'--text-color': textColorCode,'--border-color': borderColorCode, } as React.CSSProperties}
                 className='w-full bg-[var(--bg-color)] text-[var(--text-color)] 
                   px-2 rounded py-1 font-bold
                   '
               >
                 {result.singingInfoName}
-              </Link>
+              </a>
             )
           })}
         </div>
