@@ -136,16 +136,6 @@ export default function LyricPage({ song, lyric, lyricIsLoading }: { song: SongM
     </svg>
     {'歌詞'}
   </a>
-  <div className="ml-2 mb-2 flex flex-wrap fill-red-600
-    text-sm font-sans font-bold text-gray-900 bg-gray-200 w-fit
-  ">
-    <p className="w-fit bg-gray-200">
-      <Info className="w-4 inline-block align-middle text-red-500 mr-1" />
-      <span className="align-middle">
-        スクショの際は、歌詞の転載にならないようご注意ください
-      </span>
-    </p>
-  </div>
   {lyricIsLoading
     ?<div className="flex flex-col gap-[4px] tablet:mx-0 mx-2">
       <Skeleton className={`flex h-[20px] w-[60%] rounded`}>
@@ -174,9 +164,19 @@ export default function LyricPage({ song, lyric, lyricIsLoading }: { song: SongM
         `}
       >
         <div id="lyricDisplayArea" className="flex flex-col gap-0 mb-4 font-sans">
-        <div className={`mt-auto ${NotoSansFont.className}`}>
-          {lyricList}
+          <div className={`mt-auto ${NotoSansFont.className}`}>
+            {lyricList}
+          </div>
         </div>
+        <div className="mt-8 mb-2 flex flex-wrap fill-red-600
+          text-sm font-sans font-bold text-gray-900 bg-gray-200 w-fit
+        ">
+          <p className="w-fit bg-gray-200">
+            <Info className="w-4 inline-block align-middle text-red-500 mr-1" />
+            <span className="align-middle">
+              スクショの際は、歌詞の転載にならないようご注意ください
+            </span>
+          </p>
         </div>
 
         {/* 下部フェード */}
