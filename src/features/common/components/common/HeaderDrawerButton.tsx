@@ -47,7 +47,7 @@ export default function HeaderDrawerButton() {
                     </svg>
                   </button>
                 </div>
-                <div className='px-4 overflow-y-auto'>
+                <div className='px-4 overflow-y-auto pb-48'>
                   <CommonMenu />
                 </div>
               </DrawerContent>
